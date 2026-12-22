@@ -7,6 +7,24 @@ local function format_terms(terms)
   return table.concat(terms, ", ")
 end
 
+local function extract_latest_year(terms)
+  if not terms or #terms == 0 then return 0 end
+
+  local max_year = 0
+
+  for _, t in ipairs(terms) do
+    local y = tostring(t):match("%d%d%d%d")
+    if y then
+      y = tonumber(y)
+      if y > max_year then
+        max_year = y
+      end
+    end
+  end
+
+  return max_year
+end
+
 function render_courses(jsonfile)
   local f = io.open(jsonfile, "r")
   if not f then
@@ -24,6 +42,12 @@ function render_courses(jsonfile)
   end
 
   tex.print("\\begin{itemize}")
+
+
+    table.sort(courses, function(a, b)
+      return extract_latest_year(b.terms) < extract_latest_year(a.terms)
+    end)
+
 
   for _, c in ipairs(courses) do
     local title = c.course_code .. " — " .. c.title
