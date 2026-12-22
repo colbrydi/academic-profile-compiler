@@ -1,20 +1,10 @@
 [
   {
-    "title": "Co-Editor, Education Department",
-    "unit": "Computing in Science & Engineering (CiSE)",
-    "institution": "IEEE",
-    "start_year": 2021,
-    "end_year": "present",
-    "role_type": "Editorial Service",
-    "service_scope": "external",
-    "notes": "Built editorial networks and reviewed and edited submissions for publication. Worked with co-editor to strategically plan the direction of the Education Department."
-  },
-  {
     "title": "Chair",
     "unit": "SIG HPC Education (SigHPCEdu) Virtual Chapter",
     "institution": "ACM / IEEE",
     "start_year": 2019,
-    "end_year": "present",
+    "end_year": "2021",
     "role_type": "Professional Leadership",
     "service_scope": "external",
     "notes": "Coordinated and organized all aspects of the virtual chapter focused on education in computation."
@@ -57,7 +47,7 @@
     "end_year": "present",
     "role_type": "Professional Outreach",
     "service_scope": "external",
-    "notes": "Volunteer facilitator for national seminars on teamwork, communication, and leadership."
+    "notes": "Volunteer facilitator for national seminars on teamwork, communication, and leadership.  Program abdopted CyberAmbassador curriculum in 2018."
   },
   {
     "title": "Campus Champion",
@@ -77,17 +67,37 @@
     "end_year": "present",
     "role_type": "Departmental Service",
     "service_scope": "internal",
-    "notes": "Helped coordinate accessible online content for students and community."
+    "notes": "Write Policies and procedures ot help coordinate department accessible online content for students and community. "
   },
   {
     "title": "Member, Academic Review Committee (ARC)",
+    "unit": "CMSE Dep   rtment",
+    "institution": "Michigan State University",
+    "start_year": 2026,
+    "end_year": "present",
+    "role_type": "Departmental Service",
+    "service_scope": "internal",
+    "notes": "Contributed to review of faculty annual reviews."
+  },
+{
+    "title": "Member, Review Promotion and Tenure (RPT)",
     "unit": "CMSE Department",
     "institution": "Michigan State University",
     "start_year": 2026,
     "end_year": "present",
     "role_type": "Departmental Service",
     "service_scope": "internal",
-    "notes": "Contributed to program and faculty evaluation."
+    "notes": "Contributed to review of faculty annual reviews."
+  },
+  {
+    "title": "Member, Virtically Integraded Projects (VIP) Planning Team",
+    "unit": "Undergraduate Research in the Provost’s Office",
+    "institution": "Michigan State University",
+    "start_year": 2026,
+    "end_year": "present",
+    "role_type": "University Service",
+    "service_scope": "internal",
+    "notes": "Contributed to review of faculty annual reviews."
   },
   {
     "title": "Faculty Advisor",

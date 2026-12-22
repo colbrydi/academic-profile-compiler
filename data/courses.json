@@ -12,25 +12,30 @@
       "Spring 2025",
       "Spring 2026",
       "Fall 2025",
-      "Fall 2026"
+      "Fall 2026",
+      "(Spring 2027)"
     ],
-    "notes": "Hybrid capstone-style course with industry, non-profit, and institutional project sponsors; includes professional skills training in teamwork, leadership, and communication."
+    "notes": "Data Science Capstone course where students work with a variety of real world projects with industry, non-profit, and institutional community partners; includes professional skills training in teamwork, leadership, and communication."
   },
   {
-    "course_code": "CMSE 499",
-    "title": "Special Topics in Vertically Integrated Projects",
+    "course_code": "UGS 295-740",
+    "title": "VIP: Exploration of Research",
     "institution": "Michigan State University",
     "level": "Undergraduate",
-    "role": "Instructor / Creator",
-    "terms": ["Spring 2026"],
+    "role": "Creator / Instructor",
+    "terms": [
+        "Spring 2026",
+        "Fall 2026",
+        "(Spring 2027)"
+    ],
     "notes": "Course created to allow students to earn credit while doing academic work; model planned for expansion campus-wide."
   },
   {
-    "course_code": "MTH 314 CMSE 314",
+    "course_code": "MTH 314 \n CMSE 314",
     "title": "Matrix Algebra with Numerical Applications",
     "institution": "Michigan State University",
     "level": "Undergraduate",
-    "role": "Course Coordinator / Instructor / Creator",
+    "role": "Creator / Instructor / Course Coordinator ",
     "terms": [
       "Fall 2017",
       "Fall 2018",
@@ -45,7 +50,7 @@
     "title": "Methods for Parallel Programming",
     "institution": "Michigan State University",
     "level": "Undergraduate",
-    "role": "Instructor / Creator",
+    "role": "Creator / Instructor",
     "terms": ["Spring 2019", "Spring 2021"],
     "notes": "Course focused on shared-memory, accelerator, and distributed parallel programming; extensive use of HPC systems."
   },
@@ -54,9 +59,9 @@
     "title": "Methods in Computational Modeling",
     "institution": "Michigan State University",
     "level": "Graduate",
-    "role": "Instructor / Creator",
+    "role": "Creator / Instructor",
     "terms": ["Fall 2019", "Spring 2020", "Fall 2020", "Fall 2026"],
-    "notes": "Redesigned course to emphasize project-based work tied to students’ own graduate research; focus on robust scientific software practices."
+    "notes": "Redesigned course to emphasize project-based work tied to students’ own graduate research; focus on robust scientific software practices that are Safe, Portable, Reproducible, Robust and Literate."
   },
   {
     "course_code": "CMSE 890",
@@ -65,20 +70,20 @@
     "level": "Graduate",
     "role": "Co-Creator / Co-Instructor",
     "terms": ["Fall 2025"],
-    "notes": "Graduate special topics course using the MFEM library; students define learning goals collaboratively with instructors."
+    "notes": "Graduate special topics course using the MFEM library; students define learning goals collaboratively with instructors. Course curriculum is a product of the NSF Funded BESFEM Grant (#2133466)."
   },
   {
     "course_code": "CMSE 890",
-    "title": "Generative AI",
+    "title": "Graduate Special Topics course on Generative AI",
     "institution": "Michigan State University",
     "level": "Graduate",
-    "role": "Co-Instructor / Co-Creator",
+    "role": "Co-Creator / Co-Instructor",
     "terms": ["Fall 2023"],
-    "notes": "Special topics course focused on generative AI methods and applications."
+    "notes": "Special topics course focused on generative AI methods and applications. Student worked with instructors to explore the newly emerging technologies in generative AI and completed projects to apply these technologies to their dissertation research."
   },
   {
     "course_code": "CMSE 890",
-    "title": "Communications, Teamwork, Ethics, and Leadership for Multidisciplinary Research Teams",
+    "title": "Graduate Special Topics Course on Communications, Teamwork, Ethics, and Leadership for Multidisciplinary Research Teams",
     "institution": "Michigan State University",
     "level": "Graduate",
     "role": "Co-Creator / Co-Instructor",
@@ -89,7 +94,8 @@
       "Fall 2022",
       "Fall 2023",
       "Fall 2024",
-      "Fall 2025"
+      "Fall 2025",
+      "(Spring 2027)"
     ],
     "notes": "Professional skills course integrating NSF CyberAmbassador materials, Responsible Conduct of Research, and NIH Entering Mentoring training."
   },
@@ -98,9 +104,9 @@
     "title": "Learning in the Digital Age: Academic, Personal, and Professional Considerations",
     "institution": "Michigan State University",
     "level": "Undergraduate",
-    "role": "Instructor",
+    "role": "Creator / Instructor",
     "terms": ["Fall 2020", "Fall 2021", "Fall 2022", "Fall 2023"],
-    "notes": "Fully online course focused on professional skills and digital tools for new students."
+    "notes": "Fully online course for freshmen and softmores to learn about data science and transitioning to the university."
   },
   {
     "course_code": "PHY 905",
@@ -112,13 +118,31 @@
     "notes": "Multi-university course led by University of Illinois; taught using a flipped-classroom model."
   },
   {
+    "course_code": "CMSE890",
+    "title": "Special Topics Graduate Course on Scientific Image Anlaysis",
+    "institution": "Michigan State University",
+    "level": "Graduate",
+    "role": "Creator / Instructor",
+    "terms": ["Spring 2018"],
+    "notes": "Course designed to support graduate student learning of methods in scientific image analysis and apply these methods to their image based research data."
+  },  
+  {
     "course_code": "UGS 200H",
     "title": "Study of Scientific Measurement Using Digital Images and Video",
     "institution": "Michigan State University",
     "level": "Undergraduate",
-    "role": "Instructor / Creator",
+    "role": "Creator / Instructor",
     "terms": ["Fall 2012", "Spring 2013"],
     "notes": "Engineering Honors research seminar focused on image and video analysis in cross-disciplinary science."
+  },
+{
+    "course_code": "UGS 200H",
+    "title": "Cybergreen, Sustainability in Supercomputing Michigan ",
+    "institution": "Michigan State University",
+    "level": "Undergraduate",
+    "role": "Creator / Instructor",
+    "terms": ["Fall 2010", "Spring 2011"],
+    "notes": "•	Developed an engineering Honors Research Seminar for first and second year students who developed individual research projects exploring methods to improve the energy efficiency of supercomputers."
   },
   {
     "course_code": "CSE 450",
@@ -135,17 +159,17 @@
     "institution": "The Ohio State University",
     "level": "Graduate",
     "role": "Co-Instructor",
-    "terms": ["Spring 2005–2009", "Spring 2011"],
-    "notes": "Weekend seminar on communication and interpersonal skills for engineers; sponsored by Tau Beta Pi."
+    "terms": ["Spring 2005", "Spring 2006", "Spring 2007", "Spring 2009", "Spring 2009", "Spring 2011"],
+    "notes": "Weekend single credit course on communication and interpersonal skills for engineers; sponsored by Tau Beta Pi."
   },
   {
     "course_code": "PSY 992",
     "title": "Programming and Mathematical Concepts in MATLAB for Research Scientists",
     "institution": "Michigan State University",
     "level": "Graduate",
-    "role": "Instructor / Creator",
+    "role": "Creator / Instructor",
     "terms": ["Fall 2006"],
-    "notes": "Course for graduate students in statistics, psychology, zoology, telecommunications, and computer science."
+    "notes": "Introductory programming course for graduate students in statistics, psychology, zoology, telecommunications, and computer science."
   },
   {
     "course_code": "EECS 373",

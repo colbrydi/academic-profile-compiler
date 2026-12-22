@@ -12,11 +12,10 @@ dofile("lua/json_render_courses_table.lua")
 dofile("lua/json_render_roles_table.lua")
 dofile("lua/json_render_honors.lua")
 dofile("lua/json_render_presentations.lua")
-dofile("lua/json_render_committees.lua")
 \end{luacode*}
 
 
-
+%dofile("lua/json_render_committees.lua")
 
 
 % ============================
@@ -63,9 +62,9 @@ dofile("lua/json_render_committees.lua")
   \leavevmode\directlua{render_all_presentations("#1")}%
 }
 
-\newcommand{\luaimportcommittees}[1]{%
-  \leavevmode\directlua{render_graduate_committees("#1")}%
-}
+%\newcommand{\luaimportcommittees}[1]{%
+%  \leavevmode\directlua{render_graduate_committees("#1")}%
+%}
 
 \newcommand{\luaimportgroupedpresentations}[1]{%
   \leavevmode\directlua{render_selected_presentations_grouped("#1")}%
@@ -87,5 +86,5 @@ dofile("lua/json_render_committees.lua")
 \let\importhonors\luaimporthonors
 \let\importselectedpresentations\luaimportselectedpresentations
 \let\importallpresentations\luaimportallpresentations
-\let\importcommittees\luaimportcommittees
+%\let\importcommittees\luaimportcommittees
 \let\importgroupedpresentations\luaimportgroupedpresentations
